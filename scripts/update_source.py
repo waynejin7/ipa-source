@@ -8,6 +8,7 @@ real bundle id / version / build / minimum iOS version from its Info.plist
 and to extract its icon. Nothing is re-hosted: downloadURL points at the
 upstream release asset.
 """
+import hashlib
 import json
 import os
 import plistlib
@@ -50,8 +51,10 @@ def latest_ipa_asset(repo, pattern):
 
 def inspect_ipa(url, slug):
     """Download the IPA, return (plist dict, icon path or None)."""
+    data = fetch(url, binary=True)
+    sha256 = hashlib.sha256(data).hexdigest()
     with tempfile.NamedTemporaryFile(suffix=".ipa", delete=False) as tmp:
-        tmp.write(fetch(url, binary=True))
+        tmp.write(data)
         tmp_path = tmp.name
     try:
         with zipfile.ZipFile(tmp_path) as zf:
@@ -75,7 +78,7 @@ def inspect_ipa(url, slug):
                 if b"CgBI" not in data[:64]:
                     icon_path = ROOT / "icons" / f"{slug}.png"
                     icon_path.write_bytes(data)
-            return plist, icon_path
+            return plist, icon_path, sha256
     finally:
         os.unlink(tmp_path)
 
@@ -151,11 +154,11 @@ def main():
             url = asset["browser_download_url"]
             if (name in old and old[name].get("downloadURL") == url
                     and isinstance(old[name].get("size"), str)
-                    and "type" in old[name]):
+                    and "sha256" in old[name]):
                 apps.append(old[name])
                 print(f"{name}: unchanged {old[name]['version']}")
                 continue
-            plist, icon_path = inspect_ipa(url, slug)
+            plist, icon_path, sha256 = inspect_ipa(url, slug)
             version = str(plist.get("CFBundleShortVersionString", "")).strip()
             build = str(plist.get("CFBundleVersion", "")).strip()
             date = rel["published_at"]
@@ -173,6 +176,8 @@ def main():
                 "subtitle": cfg["description"],
                 "versionDescription": (rel.get("body") or rel.get("name") or rel["tag_name"])[:2000],
                 "build": build,
+                "minimumOSVersion": str(plist.get("MinimumOSVersion", "")),
+                "sha256": sha256,
                 "version": version,
                 "versionDate": date,
                 "downloadURL": url,
