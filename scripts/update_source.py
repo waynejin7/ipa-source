@@ -149,7 +149,9 @@ def main():
             if asset is None:
                 raise RuntimeError("no matching .ipa asset in recent releases")
             url = asset["browser_download_url"]
-            if name in old and old[name].get("downloadURL") == url:
+            if (name in old and old[name].get("downloadURL") == url
+                    and isinstance(old[name].get("size"), str)
+                    and "type" in old[name]):
                 apps.append(old[name])
                 print(f"{name}: unchanged {old[name]['version']}")
                 continue
@@ -164,20 +166,17 @@ def main():
                 "localizedDescription": cfg["description"],
                 "iconURL": f"{RAW}/icons/{slug}.png" if icon_path
                            else f"https://github.com/{cfg['repo'].split('/')[0]}.png",
-                "tintColor": cfg["tintColor"],
+                "tintColor": cfg["tintColor"].lstrip("#"),
+                "type": "1",
+                "lock": "0",
+                "isLanZouCloud": "0",
+                "subtitle": cfg["description"],
+                "versionDescription": (rel.get("body") or rel.get("name") or rel["tag_name"])[:2000],
+                "build": build,
                 "version": version,
                 "versionDate": date,
                 "downloadURL": url,
-                "size": asset["size"],
-                "versions": [{
-                    "version": version,
-                    "buildVersion": build,
-                    "date": date,
-                    "downloadURL": url,
-                    "size": asset["size"],
-                    "minOSVersion": str(plist.get("MinimumOSVersion", "")),
-                    "localizedDescription": (rel.get("name") or rel["tag_name"]),
-                }],
+                "size": str(asset["size"]),
             }
             apps.append(entry)
             print(f"{name}: {version} ({build}) {entry['bundleIdentifier']}")
