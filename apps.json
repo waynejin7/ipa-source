@@ -2,7 +2,7 @@
   "apps": [
     {
       "assetPattern": "^SimpleLive-iOS-.*\\.ipa$",
-      "description": "简简单单的看直播（Wayne 的 fork 构建，未签名 IPA）",
+      "description": "用于观看直播的跨平台客户端，发布Android、Android TV、Windows、Linux、macOS和iOS等平台安装包，适合在手机、电视和桌面设备上使用。",
       "developerName": "June6699 / waynejin7 fork",
       "name": "SimpleLive",
       "repo": "waynejin7/art_simple_live",
@@ -10,7 +10,7 @@
     },
     {
       "assetPattern": "\\.ipa$",
-      "description": "受 Apple Music 启发的流媒体与本地音乐播放器（iPhone / iPad）",
+      "description": "面向iPhone与iPad的音乐播放器，可导入本地音频并按歌曲、专辑和艺人整理资料库，登录网易云音乐后还能浏览每日推荐、私人雷达，并将本地与在线曲目混合播放。",
       "developerName": "Fab1e2000",
       "name": "NeoMusic",
       "repo": "Fab1e2000/NeoMusic",
@@ -18,7 +18,7 @@
     },
     {
       "assetPattern": "ios.*\\.ipa$",
-      "description": "跨平台成人内容聚合客户端",
+      "description": "面向成年用户的跨平台内容聚合客户端，汇集图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更和离线下载，日常推荐使用安卓手机版。",
       "developerName": "twobirdsfly",
       "name": "Hentai-Park",
       "repo": "twobirdsfly/Hentai-Park",
@@ -26,7 +26,7 @@
     },
     {
       "assetPattern": "^MeloX-iOS-unsigned\\.ipa$",
-      "description": "iOS / macOS 原生第三方网易云音乐客户端",
+      "description": "面向 iPhone、iPad 与 Mac 的第三方网易云音乐客户端，以原生 SwiftUI 构建，提供浏览、歌词与播放队列等功能。",
       "developerName": "youshen2",
       "name": "MeloX",
       "repo": "youshen2/MeloX",
@@ -34,7 +34,7 @@
     },
     {
       "assetPattern": "_ios\\.ipa$",
-      "description": "跨平台短剧客户端",
+      "description": "不内置视频源的跨平台短剧视频客户端，需接入第三方插件或站点订阅观看内容，支持多源聚合搜索、切源播放与弹幕，覆盖桌面、移动端和安卓电视。",
       "developerName": "zxsos",
       "name": "HGhubX",
       "repo": "zxsos/HGhubX",
@@ -42,7 +42,7 @@
     },
     {
       "assetPattern": "\\.ipa$",
-      "description": "MobileGestalt 编辑工具（iOS 27）",
+      "description": "面向苹果手机和平板的MobileGestalt系统配置编辑工具，可调整地区代码、显示与设备功能预设，并提供备份，适用于iOS 27.0至27.3 beta 1。",
       "developerName": "huami1314",
       "name": "GestaltX",
       "repo": "huami1314/GestaltX",
@@ -50,7 +50,7 @@
     },
     {
       "assetPattern": "\\.ipa$",
-      "description": "Bangumi（bgm.tv）非官方客户端",
+      "description": "bgm.tv的非官方移动客户端，面向安卓与iOS用户，提供ACG作品的追番记录与浏览功能，界面针对移动端重新设计并支持自定义。",
       "developerName": "czy0729",
       "name": "Bangumi",
       "repo": "czy0729/Bangumi",
@@ -58,7 +58,7 @@
     },
     {
       "assetPattern": "^ani-.*\\.ipa$",
-      "description": "集找番、追番、看番于一体的弹幕追番平台",
+      "description": "面向动漫观众的跨平台追番应用，可浏览番剧信息与新番时间表，聚合多种视频源和弹幕，并通过 Bangumi 云同步观看进度、支持离线缓存。",
       "developerName": "open-ani",
       "name": "Animeko",
       "repo": "open-ani/animeko",
@@ -69,7 +69,7 @@
       "repo": "Darkatse/TauriTavern",
       "assetPattern": "-ios-arm64\\.ipa$",
       "developerName": "Darkatse",
-      "description": "SillyTavern 的 Tauri/Rust 重写版",
+      "description": "面向大模型聊天用户的 SillyTavern 原生应用，以 Tauri/Rust 重写，支持 Windows、macOS、Linux、Android 与 iOS，开箱即用。",
       "tintColor": "#6C5CE7"
     }
   ],
