@@ -87,6 +87,14 @@
       "developerName": "81199000",
       "description": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
       "tintColor": "#161823"
+    },
+    {
+      "name": "Skydive",
+      "repo": "waynejin7/skydive-ios-build",
+      "assetPattern": "^Skydive-.*\\.ipa$",
+      "developerName": "waynejin7",
+      "description": "Skydive iOS 版，waynejin7 自行编译的完整包，含内置隧道，未签名 IPA。",
+      "tintColor": "#5E5CE6"
     }
   ],
   "branch": "main",
@@ -102,6 +110,7 @@
       "medpar/pebble",
       "liketrek/TREK",
       "gaozhangmin/boxplayer"
-    ]
+    ],
+    "ownRepos": true
   }
 }

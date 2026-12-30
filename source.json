@@ -222,6 +222,26 @@
       "versionDate": "2026-12-25T12:07:02Z",
       "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
       "size": "25364557"
+    },
+    {
+      "name": "Skydive",
+      "bundleIdentifier": "com.waynejin7.skydive",
+      "developerName": "waynejin7",
+      "localizedDescription": "Skydive iOS 版，waynejin7 自行编译的完整包，含内置隧道，未签名 IPA。",
+      "iconURL": "https://github.com/waynejin7.png",
+      "tintColor": "5E5CE6",
+      "type": "1",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "subtitle": "Skydive iOS 版，waynejin7 自行编译的完整包，含内置隧道，未签名 IPA。",
+      "versionDescription": "Skydive iOS 版，waynejin7 自行编译的完整包，含内置隧道，未签名 IPA。",
+      "build": "76",
+      "minimumOSVersion": "27.0",
+      "sha256": "72e60e6b383e62e7c36c112db566435fc285723bad1b30eeecd9d957825de6f3",
+      "version": "0.30.0",
+      "versionDate": "2026-12-29T12:55:40Z",
+      "downloadURL": "https://github.com/waynejin7/skydive-ios-build/releases/download/build-1/Skydive-full-unsigned.ipa",
+      "size": "16159385"
     }
   ],
   "news": []
