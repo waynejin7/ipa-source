@@ -1,0 +1,91 @@
+{
+  "apps": [
+    {
+      "assetPattern": "^SimpleLive-iOS-.*\\.ipa$",
+      "description": "简简单单的看直播（Wayne 的 fork 构建，未签名 IPA）",
+      "developerName": "June6699 / waynejin7 fork",
+      "name": "SimpleLive",
+      "repo": "waynejin7/art_simple_live",
+      "tintColor": "#2E7CF6"
+    },
+    {
+      "assetPattern": "\\.ipa$",
+      "description": "受 Apple Music 启发的流媒体与本地音乐播放器（iPhone / iPad）",
+      "developerName": "Fab1e2000",
+      "name": "NeoMusic",
+      "repo": "Fab1e2000/NeoMusic",
+      "tintColor": "#FA2D48"
+    },
+    {
+      "assetPattern": "ios.*\\.ipa$",
+      "description": "跨平台成人内容聚合客户端",
+      "developerName": "twobirdsfly",
+      "name": "Hentai-Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "tintColor": "#8E44AD"
+    },
+    {
+      "assetPattern": "^MeloX-iOS-unsigned\\.ipa$",
+      "description": "iOS / macOS 原生第三方网易云音乐客户端",
+      "developerName": "youshen2",
+      "name": "MeloX",
+      "repo": "youshen2/MeloX",
+      "tintColor": "#E60026"
+    },
+    {
+      "assetPattern": "_ios\\.ipa$",
+      "description": "跨平台短剧客户端",
+      "developerName": "zxsos",
+      "name": "HGhubX",
+      "repo": "zxsos/HGhubX",
+      "tintColor": "#F39C12"
+    },
+    {
+      "assetPattern": "\\.ipa$",
+      "description": "MobileGestalt 编辑工具（iOS 27）",
+      "developerName": "huami1314",
+      "name": "GestaltX",
+      "repo": "huami1314/GestaltX",
+      "tintColor": "#16A085"
+    },
+    {
+      "assetPattern": "\\.ipa$",
+      "description": "Bangumi（bgm.tv）非官方客户端",
+      "developerName": "czy0729",
+      "name": "Bangumi",
+      "repo": "czy0729/Bangumi",
+      "tintColor": "#F09199"
+    },
+    {
+      "assetPattern": "^ani-.*\\.ipa$",
+      "description": "集找番、追番、看番于一体的弹幕追番平台",
+      "developerName": "open-ani",
+      "name": "Animeko",
+      "repo": "open-ani/animeko",
+      "tintColor": "#3D7BF5"
+    },
+    {
+      "name": "TauriTavern",
+      "repo": "Darkatse/TauriTavern",
+      "assetPattern": "-ios-arm64\\.ipa$",
+      "developerName": "Darkatse",
+      "description": "SillyTavern 的 Tauri/Rust 重写版",
+      "tintColor": "#6C5CE7"
+    }
+  ],
+  "branch": "main",
+  "identifier": "com.waynejin7.ipa-source",
+  "repo": "waynejin7/ipa-source",
+  "sourceName": "Wayne 的 IPA 源",
+  "autoDiscover": {
+    "starredAfter": "2026-12-30T08:35:00Z",
+    "user": "waynejin7",
+    "excludeRepos": [
+      "June6699/dart_simple_live",
+      "YunYouJun/cook",
+      "medpar/pebble",
+      "liketrek/TREK",
+      "gaozhangmin/boxplayer"
+    ]
+  }
+}

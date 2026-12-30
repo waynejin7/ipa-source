@@ -1,0 +1,215 @@
+{
+  "name": "Wayne 的 IPA 源",
+  "identifier": "com.waynejin7.ipa-source",
+  "sourceURL": "https://raw.githubusercontent.com/waynejin7/ipa-source/main/source.json",
+  "apps": [
+    {
+      "name": "SimpleLive",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699 / waynejin7 fork",
+      "localizedDescription": "简简单单的看直播（Wayne 的 fork 构建，未签名 IPA）",
+      "iconURL": "https://raw.githubusercontent.com/waynejin7/ipa-source/main/icons/simplelive.png",
+      "tintColor": "#2E7CF6",
+      "version": "1.13.6",
+      "versionDate": "2026-12-25T14:25:01Z",
+      "downloadURL": "https://github.com/waynejin7/art_simple_live/releases/download/fork-build-34/SimpleLive-iOS-1.13.6-unsigned.ipa",
+      "size": 35442104,
+      "versions": [
+        {
+          "version": "1.13.6",
+          "buildVersion": "11306",
+          "date": "2026-12-25T14:25:01Z",
+          "downloadURL": "https://github.com/waynejin7/art_simple_live/releases/download/fork-build-34/SimpleLive-iOS-1.13.6-unsigned.ipa",
+          "size": 35442104,
+          "minOSVersion": "14.0",
+          "localizedDescription": "1.8.6"
+        }
+      ]
+    },
+    {
+      "name": "NeoMusic",
+      "bundleIdentifier": "com.elsterlee.NeoMusic",
+      "developerName": "Fab1e2000",
+      "localizedDescription": "受 Apple Music 启发的流媒体与本地音乐播放器（iPhone / iPad）",
+      "iconURL": "https://github.com/Fab1e2000.png",
+      "tintColor": "#FA2D48",
+      "version": "0.3.4",
+      "versionDate": "2026-12-26T06:14:48Z",
+      "downloadURL": "https://github.com/Fab1e2000/NeoMusic/releases/download/v0.3.4/NeoMusic-v0.3.4-unsigned.ipa",
+      "size": 42208213,
+      "versions": [
+        {
+          "version": "0.3.4",
+          "buildVersion": "1",
+          "date": "2026-12-26T06:14:48Z",
+          "downloadURL": "https://github.com/Fab1e2000/NeoMusic/releases/download/v0.3.4/NeoMusic-v0.3.4-unsigned.ipa",
+          "size": 42208213,
+          "minOSVersion": "27.0",
+          "localizedDescription": "NeoMusic v0.3.4"
+        }
+      ]
+    },
+    {
+      "name": "Hentai-Park",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "localizedDescription": "跨平台成人内容聚合客户端",
+      "iconURL": "https://github.com/twobirdsfly.png",
+      "tintColor": "#8E44AD",
+      "version": "0.19.1",
+      "versionDate": "2026-12-29T12:39:21Z",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+      "size": 22183600,
+      "versions": [
+        {
+          "version": "0.19.1",
+          "buildVersion": "106",
+          "date": "2026-12-29T12:39:21Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+          "size": 22183600,
+          "minOSVersion": "15.0",
+          "localizedDescription": "HentaiPark v0.19.1"
+        }
+      ]
+    },
+    {
+      "name": "MeloX",
+      "bundleIdentifier": "moye.MeloX",
+      "developerName": "youshen2",
+      "localizedDescription": "iOS / macOS 原生第三方网易云音乐客户端",
+      "iconURL": "https://github.com/youshen2.png",
+      "tintColor": "#E60026",
+      "version": "2.0",
+      "versionDate": "2026-12-12T07:52:42Z",
+      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+      "size": 34588870,
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "9110601",
+          "date": "2026-12-12T07:52:42Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+          "size": 34588870,
+          "minOSVersion": "26.0",
+          "localizedDescription": "MeloX iOS + Apple Watch v1.6.1"
+        }
+      ]
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "localizedDescription": "跨平台短剧客户端",
+      "iconURL": "https://github.com/zxsos.png",
+      "tintColor": "#F39C12",
+      "version": "3.10.3",
+      "versionDate": "2026-12-30T04:39:35Z",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+      "size": 21896695,
+      "versions": [
+        {
+          "version": "3.10.3",
+          "buildVersion": "3.10.3",
+          "date": "2026-12-30T04:39:35Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+          "size": 21896695,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v3.10.3"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "localizedDescription": "MobileGestalt 编辑工具（iOS 27）",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#16A085",
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0",
+          "localizedDescription": "GestaltX v1.2.4"
+        }
+      ]
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "localizedDescription": "Bangumi（bgm.tv）非官方客户端",
+      "iconURL": "https://github.com/czy0729.png",
+      "tintColor": "#F09199",
+      "version": "8.42.4",
+      "versionDate": "2026-12-02T13:24:49Z",
+      "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+      "size": 30154735,
+      "versions": [
+        {
+          "version": "8.42.4",
+          "buildVersion": "1",
+          "date": "2026-12-02T13:24:49Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "minOSVersion": "16.4",
+          "localizedDescription": "8.42.4"
+        }
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台",
+      "iconURL": "https://github.com/open-ani.png",
+      "tintColor": "#3D7BF5",
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T00:22:07Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "size": 49913460,
+      "versions": [
+        {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "date": "2026-12-30T00:22:07Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "minOSVersion": "16.0",
+          "localizedDescription": "6.5.1"
+        }
+      ]
+    },
+    {
+      "name": "TauriTavern",
+      "bundleIdentifier": "com.tauritavern.client",
+      "developerName": "Darkatse",
+      "localizedDescription": "SillyTavern 的 Tauri/Rust 重写版",
+      "iconURL": "https://github.com/Darkatse.png",
+      "tintColor": "#6C5CE7",
+      "version": "2.5.1",
+      "versionDate": "2026-11-30T09:36:57Z",
+      "downloadURL": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-ios-arm64.ipa",
+      "size": 63908575,
+      "versions": [
+        {
+          "version": "2.5.1",
+          "buildVersion": "2.5.1",
+          "date": "2026-11-30T09:36:57Z",
+          "downloadURL": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-ios-arm64.ipa",
+          "size": 63908575,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v2.5.1"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
