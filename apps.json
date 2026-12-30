@@ -71,6 +71,22 @@
       "developerName": "Darkatse",
       "description": "面向大模型聊天用户的 SillyTavern 原生应用，以 Tauri/Rust 重写，支持 Windows、macOS、Linux、Android 与 iOS，开箱即用。",
       "tintColor": "#6C5CE7"
+    },
+    {
+      "name": "GuoDuo",
+      "repo": "81199000/GuoDuo",
+      "assetPattern": "^GuoDuo-.*-unsigned\\.ipa$",
+      "developerName": "81199000",
+      "description": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
+      "tintColor": "#FF3B30"
+    },
+    {
+      "name": "DouDuo",
+      "repo": "81199000/DouDuo",
+      "assetPattern": "^DouDuo-.*-unsigned\\.ipa$",
+      "developerName": "81199000",
+      "description": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
+      "tintColor": "#161823"
     }
   ],
   "branch": "main",
