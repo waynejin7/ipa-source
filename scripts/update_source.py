@@ -155,6 +155,11 @@ def main():
             if (name in old and old[name].get("downloadURL") == url
                     and isinstance(old[name].get("size"), str)
                     and "sha256" in old[name]):
+                # Descriptions always come from the project intro in
+                # apps.json, never from release notes.
+                old[name]["localizedDescription"] = cfg["description"]
+                old[name]["subtitle"] = cfg["description"]
+                old[name]["versionDescription"] = cfg["description"]
                 apps.append(old[name])
                 print(f"{name}: unchanged {old[name]['version']}")
                 continue
@@ -174,7 +179,7 @@ def main():
                 "lock": "0",
                 "isLanZouCloud": "0",
                 "subtitle": cfg["description"],
-                "versionDescription": (rel.get("body") or rel.get("name") or rel["tag_name"])[:2000],
+                "versionDescription": cfg["description"],
                 "build": build,
                 "minimumOSVersion": str(plist.get("MinimumOSVersion", "")),
                 "sha256": sha256,
@@ -188,6 +193,9 @@ def main():
         except Exception as exc:  # keep the old entry rather than dropping the app
             failures.append(f"{name}: {exc}")
             if name in old:
+                old[name]["localizedDescription"] = cfg["description"]
+                old[name]["subtitle"] = cfg["description"]
+                old[name]["versionDescription"] = cfg["description"]
                 apps.append(old[name])
 
     source = {
