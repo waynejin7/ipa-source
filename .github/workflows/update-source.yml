@@ -1,0 +1,31 @@
+name: Update IPA source
+
+on:
+  schedule:
+    # 04:17 Beijing time daily
+    - cron: "17 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate source.json from upstream releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_source.py
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add source.json apps.json icons
+            git commit -m "Update IPA source"
+            git push
+          else
+            echo "No changes"
+          fi
