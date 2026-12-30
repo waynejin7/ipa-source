@@ -95,6 +95,51 @@
       "developerName": "waynejin7",
       "description": "Skydive iOS 版，waynejin7 自行编译的完整包，含内置隧道，未签名 IPA。",
       "tintColor": "#5E5CE6"
+    },
+    {
+      "name": "Awe",
+      "repo": "huami1314/Awe",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "huami1314",
+      "description": "第三方抖音客户端，适配 iPhone Duo 与普通 iPhone",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:14:06Z"
+    },
+    {
+      "name": "swift-c001apk",
+      "repo": "AsrielXuwu/swift-c001apk",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "AsrielXuwu",
+      "description": "原生SwiftUI iOS端最好的酷安第三方客户端没有之一",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:14:01Z"
+    },
+    {
+      "name": "Cloudn",
+      "repo": "mengangs/Cloudn",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "mengangs",
+      "description": "Cloudn",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:13:04Z"
+    },
+    {
+      "name": "COBO",
+      "repo": "Costben/COBO",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "Costben",
+      "description": "Cobo COUI 第三方微博客户端",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:12:57Z"
+    },
+    {
+      "name": "PiliPlus",
+      "repo": "bggRGjQaUbCoE/PiliPlus",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "bggRGjQaUbCoE",
+      "description": "PiliPlus",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:12:49Z"
     }
   ],
   "branch": "main",
