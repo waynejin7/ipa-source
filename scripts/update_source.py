@@ -112,7 +112,11 @@ def discover_new_stars():
             repo = item["repo"]["full_name"]
             if repo.lower() in known or repo.lower() in excluded:
                 continue
-            _, asset = latest_ipa_asset(repo, AUTO_ASSET)
+            try:
+                _, asset = latest_ipa_asset(repo, AUTO_ASSET)
+            except Exception as exc:
+                print(f"skip {repo}: {exc}")
+                continue
             if asset is None:
                 continue
             name = item["repo"]["name"]
@@ -136,8 +140,59 @@ def discover_new_stars():
         json.dumps(CONFIG, ensure_ascii=False, indent=2) + "\n")
 
 
+def discover_own_repos():
+    """Append apps.json entries for the owner's own repos that publish an
+    .ipa in a stable release (e.g. self-built forks). The source repo
+    itself is skipped."""
+    auto = CONFIG.get("autoDiscover")
+    if not auto or not auto.get("ownRepos"):
+        return
+    known = {a["repo"].lower() for a in CONFIG["apps"]}
+    excluded = {r.lower() for r in auto.get("excludeRepos", [])}
+    excluded.add(CONFIG["repo"].lower())
+    page = 1
+    while True:
+        repos = fetch(
+            f"https://api.github.com/users/{auto['user']}/repos"
+            f"?per_page=100&page={page}&sort=pushed")
+        if not repos:
+            break
+        for repo_info in repos:
+            repo = repo_info["full_name"]
+            if repo.lower() in known or repo.lower() in excluded:
+                continue
+            try:
+                _, asset = latest_ipa_asset(repo, AUTO_ASSET)
+            except Exception as exc:
+                print(f"skip {repo}: {exc}")
+                continue
+            if asset is None:
+                continue
+            name = repo_info["name"]
+            if any(a["name"].lower() == name.lower() for a in CONFIG["apps"]):
+                name = f"{auto['user']}-{name}"
+            CONFIG["apps"].append({
+                "name": name,
+                "repo": repo,
+                "assetPattern": AUTO_ASSET,
+                "developerName": auto["user"],
+                "description": repo_info.get("description")
+                               or f"{name}（{auto['user']} 仓库发布的 IPA）。",
+                "tintColor": "#2E7CF6",
+                "autoDiscovered": "own-repo",
+            })
+            known.add(repo.lower())
+            print(f"discovered own repo with IPA: {repo}")
+        if len(repos) < 100:
+            break
+        page += 1
+    (ROOT / "apps.json").write_text(
+        json.dumps(CONFIG, ensure_ascii=False, indent=2) + "\n")
+
+
 def main():
     discover_new_stars()
+    discover_own_repos()
     source_path = ROOT / "source.json"
     old = {}
     if source_path.exists():
