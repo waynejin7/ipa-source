@@ -140,6 +140,94 @@
       "description": "PiliPlus",
       "tintColor": "#2E7CF6",
       "autoDiscovered": "2026-12-30T09:12:49Z"
+    },
+    {
+      "name": "Apollo-Reborn",
+      "repo": "Apollo-Reborn/Apollo-Reborn",
+      "assetPattern": "^Apollo-Reborn-.*(?<!NOEXTENSIONS)\\.ipa$",
+      "developerName": "Apollo-Reborn",
+      "description": "为仍想在 iOS 设备上使用 Apollo 的 Reddit 用户提供改版应用，可填入自有 API 密钥继续使用，并解锁部分 Ultra 功能及多项体验增强。",
+      "tintColor": "#FF4500"
+    },
+    {
+      "name": "YouProEXTRA",
+      "repo": "mrdrvt99/YouProEXTRA",
+      "assetPattern": "\\.ipa$",
+      "developerName": "mrdrvt99",
+      "description": "为 iOS 版 YouTube 打包多种增强插件的构建项目，可实现去广告、后台播放、视频下载、画中画与 SponsorBlock 等功能。",
+      "tintColor": "#FF0000"
+    },
+    {
+      "name": "NeoFreeBird",
+      "repo": "NeoFreeBird/app",
+      "assetPattern": "-X_.*\\.ipa$",
+      "developerName": "NeoFreeBird",
+      "description": "一款改版 Twitter/X 应用，面向 iOS 侧载用户，提供品牌与图标还原、BHTwitter 功能及其他体验优化，可通过 AltStore 等方式安装。",
+      "tintColor": "#1D9BF0"
+    },
+    {
+      "name": "zhihu-minus-minus",
+      "repo": "huamurui/zhihu-minus-minus",
+      "assetPattern": "\\.ipa$",
+      "developerName": "huamurui",
+      "description": "一款轻量无广告的第三方知乎客户端，支持安卓与 iOS，提供推荐、热榜、搜索、日报和评论浏览，并可过滤广告与屏蔽指定内容。",
+      "tintColor": "#0066FF"
+    },
+    {
+      "name": "doer",
+      "repo": "moliango/doer",
+      "assetPattern": "\\.ipa$",
+      "developerName": "moliango",
+      "description": "一款原生 iOS 版 Linux.do 客户端，采用 UIKit 构建，支持浏览分类与标签、阅读帖子、回复点赞、查看图片和多主题切换。",
+      "tintColor": "#2E7CF6"
+    },
+    {
+      "name": "AirBeep",
+      "repo": "LinkPass888/AirBeep",
+      "assetPattern": "\\.ipa$",
+      "developerName": "LinkPass888",
+      "description": "一款面向 iPhone 与 iPad 的 iOS 工具，可静音通话录音披露提示音，并自动备份原始音频、锁定缓存及查看运行日志。",
+      "tintColor": "#34C759"
+    },
+    {
+      "name": "AnimeFlow",
+      "repo": "openAnimeFlow/AnimeFlow",
+      "assetPattern": "\\.ipa$",
+      "developerName": "openAnimeFlow",
+      "description": "一款跨平台看番与追番客户端，支持安卓、iOS 和桌面系统，可同步 Bangumi 收藏、切换播放源，并显示可避让人物的弹幕。",
+      "tintColor": "#00B4AB"
+    },
+    {
+      "name": "TiebaPure-iOS",
+      "repo": "infinityf4p/TiebaPure-iOS",
+      "assetPattern": "\\.ipa$",
+      "developerName": "infinityf4p",
+      "description": "一款原生 SwiftUI 第三方百度贴吧客户端，面向 iOS 用户，支持浏览搜索、楼中楼评论、收藏、签到、发帖与本地阅读记录。",
+      "tintColor": "#3385FF"
+    },
+    {
+      "name": "pure_live",
+      "repo": "liuchuancong/pure_live",
+      "assetPattern": "\\.ipa$",
+      "developerName": "liuchuancong",
+      "description": "一款基于 Flutter 的直播聚合播放器，支持安卓及安卓电视、iOS 与桌面平台，可观看多个国内外直播站点和自定义 IPTV 源，并支持弹幕。注意：当前 IPA 为 TrollStore 版。",
+      "tintColor": "#FF6B35"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "repo": "LinkPass888/Kazumi-Swift",
+      "assetPattern": "\\.ipa$",
+      "developerName": "LinkPass888",
+      "description": "一款原生 SwiftUI 番剧采集与在线观看应用，面向 iOS 用户，支持自定义规则、弹幕、实时超分辨率、追番同步和离线下载。",
+      "tintColor": "#AF52DE"
+    },
+    {
+      "name": "Aidoku",
+      "repo": "Aidoku/Aidoku",
+      "assetPattern": "\\.ipa$",
+      "developerName": "Aidoku",
+      "description": "一款面向 iOS、iPadOS 与 macOS 的漫画阅读应用，支持本地 CBZ 文件、外部漫画源、下载阅读，并可接入 AniList 等追踪服务。",
+      "tintColor": "#5E5CE6"
     }
   ],
   "branch": "main",
