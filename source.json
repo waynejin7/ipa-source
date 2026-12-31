@@ -582,6 +582,26 @@
       "versionDate": "2026-12-25T16:44:32Z",
       "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
       "size": "49096748"
+    },
+    {
+      "name": "Regram-iOS",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "localizedDescription": "Reza：基于 Telegram iOS 源码维护的开源第三方客户端（RegramDev/Regram-ios），带端侧广告过滤、防撤回、幽灵模式、AI 翻译与深度外观定制，支持应用内更新。",
+      "iconURL": "https://reza.vki.im/assets/icon.png",
+      "tintColor": "26A5E4",
+      "type": "1",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "subtitle": "Reza：基于 Telegram iOS 源码维护的开源第三方客户端（RegramDev/Regram-ios），带端侧广告过滤、防撤回、幽灵模式、AI 翻译与深度外观定制，支持应用内更新。",
+      "versionDescription": "Reza：基于 Telegram iOS 源码维护的开源第三方客户端（RegramDev/Regram-ios），带端侧广告过滤、防撤回、幽灵模式、AI 翻译与深度外观定制，支持应用内更新。",
+      "build": "34676",
+      "minimumOSVersion": "15.0",
+      "sha256": "89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786",
+      "version": "13.5",
+      "versionDate": "2026-12-30T10:00:49Z",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+      "size": "133481943"
     }
   ],
   "news": []

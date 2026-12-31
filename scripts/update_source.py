@@ -227,8 +227,9 @@ def main():
                 "bundleIdentifier": plist["CFBundleIdentifier"],
                 "developerName": cfg["developerName"],
                 "localizedDescription": cfg["description"],
-                "iconURL": f"{RAW}/icons/{slug}.png" if icon_path
-                           else f"https://github.com/{cfg['repo'].split('/')[0]}.png",
+                "iconURL": cfg.get("iconURL") or (
+                    f"{RAW}/icons/{slug}.png" if icon_path
+                    else f"https://github.com/{cfg['repo'].split('/')[0]}.png"),
                 "tintColor": cfg["tintColor"].lstrip("#"),
                 "type": "1",
                 "lock": "0",

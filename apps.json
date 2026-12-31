@@ -237,6 +237,15 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "tintColor": "#2E7CF6",
       "autoDiscovered": "2026-12-30T09:26:05Z"
+    },
+    {
+      "name": "Regram-iOS",
+      "repo": "RegramDev/Regram-ios",
+      "assetPattern": "^Reza-.*\\.ipa$",
+      "developerName": "RegramDev",
+      "description": "Reza：基于 Telegram iOS 源码维护的开源第三方客户端（RegramDev/Regram-ios），带端侧广告过滤、防撤回、幽灵模式、AI 翻译与深度外观定制，支持应用内更新。",
+      "tintColor": "#26A5E4",
+      "iconURL": "https://reza.vki.im/assets/icon.png"
     }
   ],
   "branch": "main",
