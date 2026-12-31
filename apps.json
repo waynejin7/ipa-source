@@ -228,6 +228,15 @@
       "developerName": "Aidoku",
       "description": "一款面向 iOS、iPadOS 与 macOS 的漫画阅读应用，支持本地 CBZ 文件、外部漫画源、下载阅读，并可接入 AniList 等追踪服务。",
       "tintColor": "#5E5CE6"
+    },
+    {
+      "name": "spotube",
+      "repo": "team-spotube/spotube",
+      "assetPattern": "(?<!TestFlight)\\.ipa$",
+      "developerName": "team-spotube",
+      "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "tintColor": "#2E7CF6",
+      "autoDiscovered": "2026-12-30T09:26:05Z"
     }
   ],
   "branch": "main",

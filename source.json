@@ -95,13 +95,13 @@
       "isLanZouCloud": "0",
       "subtitle": "不内置视频源的跨平台短剧视频客户端，需接入第三方插件或站点订阅观看内容，支持多源聚合搜索、切源播放与弹幕，覆盖桌面、移动端和安卓电视。",
       "versionDescription": "不内置视频源的跨平台短剧视频客户端，需接入第三方插件或站点订阅观看内容，支持多源聚合搜索、切源播放与弹幕，覆盖桌面、移动端和安卓电视。",
-      "build": "3.10.3",
+      "build": "3.10.4",
       "minimumOSVersion": "15.0",
-      "sha256": "d3c5fa944479975d3e10a9a2b2463b7030ff04cbe681890c8b0abb532253ec2e",
-      "version": "3.10.3",
-      "versionDate": "2026-12-30T04:39:35Z",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-      "size": "21896695"
+      "sha256": "8995739d26c456cc5271bc61083d810b9dd73970e2c07d964a8ec60789b3f2a3",
+      "version": "3.10.4",
+      "versionDate": "2026-12-30T12:02:29Z",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+      "size": "21911095"
     },
     {
       "name": "GestaltX",
@@ -562,6 +562,26 @@
       "versionDate": "2026-11-30T19:57:32Z",
       "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
       "size": "15039389"
+    },
+    {
+      "name": "spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "localizedDescription": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "iconURL": "https://github.com/team-spotube.png",
+      "tintColor": "2E7CF6",
+      "type": "1",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "subtitle": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "versionDescription": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "build": "1",
+      "minimumOSVersion": "15.0",
+      "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+      "version": "1.0",
+      "versionDate": "2026-12-25T16:44:32Z",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+      "size": "49096748"
     }
   ],
   "news": []
