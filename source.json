@@ -55,13 +55,13 @@
       "isLanZouCloud": "0",
       "subtitle": "面向成年用户的跨平台内容聚合客户端，汇集图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更和离线下载，日常推荐使用安卓手机版。",
       "versionDescription": "面向成年用户的跨平台内容聚合客户端，汇集图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更和离线下载，日常推荐使用安卓手机版。",
-      "build": "106",
+      "build": "109",
       "minimumOSVersion": "15.0",
-      "sha256": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946",
-      "version": "0.19.1",
-      "versionDate": "2026-12-29T12:39:21Z",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
-      "size": "22183600"
+      "sha256": "5caf7ab2f7119016a7338b8307eb771ea31a8b2678323a029e7ed7bfb40bc0ea",
+      "version": "0.20.0",
+      "versionDate": "2026-12-31T19:03:11Z",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+      "size": "23413798"
     },
     {
       "name": "MeloX",
@@ -195,13 +195,13 @@
       "isLanZouCloud": "0",
       "subtitle": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
       "versionDescription": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
-      "build": "61",
+      "build": "62",
       "minimumOSVersion": "18.4",
-      "sha256": "0afc0b11aee2cfa70b71d0a02e642f37724cf7862ebf6a76fedc9f9f343a8625",
-      "version": "2.3",
-      "versionDate": "2026-12-27T08:36:23Z",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-      "size": "16661124"
+      "sha256": "b019e6e0e835968dc4e6d336dd717d9654d802d6c52a99c94e28ea619789a675",
+      "version": "2.4",
+      "versionDate": "2026-12-31T11:20:09Z",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+      "size": "17924762"
     },
     {
       "name": "DouDuo",
@@ -215,13 +215,13 @@
       "isLanZouCloud": "0",
       "subtitle": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
       "versionDescription": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad。",
-      "build": "163",
+      "build": "164",
       "minimumOSVersion": "26.0",
-      "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
-      "version": "3.3.0",
-      "versionDate": "2026-12-25T12:07:02Z",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-      "size": "25364557"
+      "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55",
+      "version": "3.4.0",
+      "versionDate": "2026-12-31T16:13:28Z",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+      "size": "25406829"
     },
     {
       "name": "Skydive",
