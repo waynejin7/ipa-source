@@ -602,6 +602,26 @@
       "versionDate": "2026-12-30T10:00:49Z",
       "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
       "size": "133481943"
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "localizedDescription": "iOS 27.0–27.2.1 免越狱 SpringBoard 插件注入工具（34306/jinsb）：状态栏网速与日期、悬浮分屏、主屏布局与翻页特效、图标主题、字体、键盘样式、剪贴板历史，并可给 YouTube、Facebook、X、TikTok 注入去广告等增强。须保留 arm64e 直接签名安装，不能用 LiveContainer。",
+      "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "type": "1",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "subtitle": "iOS 27.0–27.2.1 免越狱 SpringBoard 插件注入工具（34306/jinsb）：状态栏网速与日期、悬浮分屏、主屏布局与翻页特效、图标主题、字体、键盘样式、剪贴板历史，并可给 YouTube、Facebook、X、TikTok 注入去广告等增强。须保留 arm64e 直接签名安装，不能用 LiveContainer。",
+      "versionDescription": "iOS 27.0–27.2.1 免越狱 SpringBoard 插件注入工具（34306/jinsb）：状态栏网速与日期、悬浮分屏、主屏布局与翻页特效、图标主题、字体、键盘样式、剪贴板历史，并可给 YouTube、Facebook、X、TikTok 注入去广告等增强。须保留 arm64e 直接签名安装，不能用 LiveContainer。",
+      "build": "1",
+      "minimumOSVersion": "26.5",
+      "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824",
+      "version": "2.6.0",
+      "versionDate": "2027-01-01T09:00:08Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": "4102203"
     }
   ],
   "news": []

@@ -246,6 +246,15 @@
       "description": "Reza：基于 Telegram iOS 源码维护的开源第三方客户端（RegramDev/Regram-ios），带端侧广告过滤、防撤回、幽灵模式、AI 翻译与深度外观定制，支持应用内更新。",
       "tintColor": "#26A5E4",
       "iconURL": "https://reza.vki.im/assets/icon.png"
+    },
+    {
+      "name": "jinsb",
+      "repo": "34306/jinsb",
+      "assetPattern": "^jinsb\\.ipa$",
+      "developerName": "34306",
+      "description": "iOS 27.0–27.2.1 免越狱 SpringBoard 插件注入工具（34306/jinsb）：状态栏网速与日期、悬浮分屏、主屏布局与翻页特效、图标主题、字体、键盘样式、剪贴板历史，并可给 YouTube、Facebook、X、TikTok 注入去广告等增强。须保留 arm64e 直接签名安装，不能用 LiveContainer。",
+      "tintColor": "#000000",
+      "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
     }
   ],
   "branch": "main",
