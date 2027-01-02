@@ -355,13 +355,13 @@
       "isLanZouCloud": "0",
       "subtitle": "为仍想在 iOS 设备上使用 Apollo 的 Reddit 用户提供改版应用，可填入自有 API 密钥继续使用，并解锁部分 Ultra 功能及多项体验增强。",
       "versionDescription": "为仍想在 iOS 设备上使用 Apollo 的 Reddit 用户提供改版应用，可填入自有 API 密钥继续使用，并解锁部分 Ultra 功能及多项体验增强。",
-      "build": "307",
+      "build": "308",
       "minimumOSVersion": "15.0",
-      "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
-      "version": "4.3.0",
-      "versionDate": "2026-12-24T20:23:04Z",
-      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
-      "size": "138390526"
+      "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
+      "version": "4.3.1",
+      "versionDate": "2027-01-01T05:39:28Z",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+      "size": "142642683"
     },
     {
       "name": "YouProEXTRA",
@@ -495,13 +495,13 @@
       "isLanZouCloud": "0",
       "subtitle": "一款原生 SwiftUI 第三方百度贴吧客户端，面向 iOS 用户，支持浏览搜索、楼中楼评论、收藏、签到、发帖与本地阅读记录。",
       "versionDescription": "一款原生 SwiftUI 第三方百度贴吧客户端，面向 iOS 用户，支持浏览搜索、楼中楼评论、收藏、签到、发帖与本地阅读记录。",
-      "build": "65",
+      "build": "66",
       "minimumOSVersion": "16.4",
-      "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4",
-      "version": "1.5.1",
-      "versionDate": "2026-12-30T22:47:47Z",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "size": "9595357"
+      "sha256": "3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2",
+      "version": "1.5.2",
+      "versionDate": "2027-01-01T15:01:21Z",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "size": "9727719"
     },
     {
       "name": "pure_live",
@@ -535,13 +535,13 @@
       "isLanZouCloud": "0",
       "subtitle": "一款原生 SwiftUI 番剧采集与在线观看应用，面向 iOS 用户，支持自定义规则、弹幕、实时超分辨率、追番同步和离线下载。",
       "versionDescription": "一款原生 SwiftUI 番剧采集与在线观看应用，面向 iOS 用户，支持自定义规则、弹幕、实时超分辨率、追番同步和离线下载。",
-      "build": "30203",
+      "build": "30204",
       "minimumOSVersion": "26.0",
-      "sha256": "373260218deeb92f620575d8c2bd9cf1154a5e5c585f5e946ccc0173ce4a4b83",
-      "version": "3.2.3",
-      "versionDate": "2026-12-29T05:49:02Z",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-      "size": "21143556"
+      "sha256": "6a26de0013db0c5b86e8886f50439309758ba4a11857df765ec8611f945d3f53",
+      "version": "3.2.4",
+      "versionDate": "2027-01-01T12:35:37Z",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "size": "21189714"
     },
     {
       "name": "Aidoku",
